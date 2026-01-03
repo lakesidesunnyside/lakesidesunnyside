@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Olamilekan Ajayi</h1>
 <h3 align="center">A sysops/ Devops professional</h3>
 
-- 🔭 I’m currently working on [Payment Gateway integration](https://github.com/lakesidesunnyside/PAYMENT-GATEWAY)
+- 🔭 I’m currently working on [Transaction Requery Webservise for etopup](https://github.com/lakesidesunnyside/ersQueryStatus)
 
 - 🌱 I’m currently learning **Oracle Cloud Infrastructure**
 
